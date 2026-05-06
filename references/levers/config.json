@@ -1,0 +1,35 @@
+{
+  "artifact_type": "config",
+  "version": "1.0",
+  "diversity_min": 3,
+  "families": {
+    "thresholds": {
+      "description": "Numeric cutoffs, sensitivity dials, tolerance windows.",
+      "examples": ["lower confidence threshold from 0.8 to 0.6", "tighten variance window", "raise minimum match score"]
+    },
+    "weights": {
+      "description": "Feature weights, score combination, ensemble mixing.",
+      "examples": ["increase weight of feature X", "rebalance ensemble", "down-weight noisy signal"]
+    },
+    "sequencing": {
+      "description": "Order of operations, pipeline stages, dependency order.",
+      "examples": ["run cheap filter before expensive scorer", "swap stage order", "insert validation step earlier"]
+    },
+    "feature_flags": {
+      "description": "Toggles, conditional code paths, experimental switches.",
+      "examples": ["enable batched mode", "disable legacy fallback", "toggle aggressive cache"]
+    },
+    "retry_policy": {
+      "description": "Backoff strategy, attempt counts, jitter, deadline behavior.",
+      "examples": ["add exponential backoff", "reduce max attempts", "add jitter to avoid thundering herd"]
+    },
+    "resource_limits": {
+      "description": "Memory caps, concurrency limits, timeout values, batch sizes.",
+      "examples": ["raise concurrency from 4 to 8", "tighten per-call timeout", "reduce batch size for memory pressure"]
+    },
+    "routing_rules": {
+      "description": "Decision branches, dispatch criteria, classification cutoffs.",
+      "examples": ["route large inputs to alternate path", "split by input class", "redirect rare cases to fallback"]
+    }
+  }
+}

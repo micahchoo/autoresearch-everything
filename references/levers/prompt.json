@@ -1,0 +1,39 @@
+{
+  "artifact_type": "prompt",
+  "version": "1.0",
+  "diversity_min": 4,
+  "families": {
+    "instruction_structure": {
+      "description": "How directives are organized — ordering, sectioning, headings, numbered steps, conditionals.",
+      "examples": ["reorder steps", "split monolith section into named subsections", "convert prose to checklist", "lift critical rule to top"]
+    },
+    "examples": {
+      "description": "Few-shot demonstrations — count, diversity, positive/negative balance, ordering.",
+      "examples": ["add adversarial example", "swap example for harder case", "remove redundant example", "add counterexample"]
+    },
+    "output_format": {
+      "description": "Constraints on what the response must look like — schema, delimiters, length caps, required sections.",
+      "examples": ["enforce JSON schema", "add length cap", "require explicit verdict line", "switch markdown to plain text"]
+    },
+    "decoding_params": {
+      "description": "Sampling and generation knobs — temperature, top_p, max_tokens, stop sequences, system context window.",
+      "examples": ["lower temperature for determinism", "add stop sequence", "raise max_tokens for long answers"]
+    },
+    "system_context": {
+      "description": "Persona, role framing, world model, project state injected before the user turn.",
+      "examples": ["add expertise framing", "inject domain glossary", "swap role description"]
+    },
+    "ordering": {
+      "description": "Where information lives in the prompt — exploits attention U-curve. Top and bottom are high-attention; middle is dead zone.",
+      "examples": ["move critical constraint from middle to bottom", "duplicate key rule at start and end", "compress dead-zone middle"]
+    },
+    "compression": {
+      "description": "Removing decorative complexity — caveman pass, hedge removal, defaults-to-complete pruning.",
+      "examples": ["caveman rewrite", "remove hedge phrases", "delete sections that fail the removal test"]
+    },
+    "delegation": {
+      "description": "When the model invokes tools vs. answers directly — tool-use triggers, scope boundaries, refusal patterns.",
+      "examples": ["add explicit tool-use trigger", "narrow scope of fallback path", "force tool invocation on ambiguity"]
+    }
+  }
+}

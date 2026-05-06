@@ -1,0 +1,43 @@
+{
+  "artifact_type": "code",
+  "version": "1.0",
+  "diversity_min": 4,
+  "families": {
+    "algorithm": {
+      "description": "Choice of algorithm or complexity class — replacing a O(n^2) scan with hashing, swapping recursion for iteration.",
+      "examples": ["swap quadratic scan for hash lookup", "replace BFS with DFS", "use precomputed index"]
+    },
+    "data_structure": {
+      "description": "Container choice and access pattern — array vs. set vs. dict, dense vs. sparse, mutable vs. immutable.",
+      "examples": ["replace list with set for membership", "switch dict to array indexed by id", "use trie for prefix queries"]
+    },
+    "caching": {
+      "description": "Memoization, lookup tables, persistent caches, lazy evaluation.",
+      "examples": ["memoize pure function", "add file-level cache", "precompute expensive map at init"]
+    },
+    "batching": {
+      "description": "Combining operations — vectorization, bulk IO, single subprocess for many items.",
+      "examples": ["batch N grep calls into single awk pass", "vectorize per-row loop", "combine N file reads"]
+    },
+    "parallelism": {
+      "description": "Concurrent execution — threads, async, subprocess pools, GPU offload.",
+      "examples": ["parallelize independent tasks", "async IO for network calls", "thread pool for CPU-bound work"]
+    },
+    "io_pattern": {
+      "description": "Streaming vs. buffered, sync vs. async, line-by-line vs. whole-file, mmap.",
+      "examples": ["stream instead of load whole file", "switch to mmap for random access", "buffer writes"]
+    },
+    "representation": {
+      "description": "Encoding choice, in-memory layout, serialization format.",
+      "examples": ["switch JSON to msgpack on hot path", "use bitset instead of bool array", "compact struct layout"]
+    },
+    "short_circuit": {
+      "description": "Early exit, lazy evaluation, conditional bypass of expensive work.",
+      "examples": ["return on first match", "skip expensive check when cheap one fails", "lazy load rare branches"]
+    },
+    "reuse": {
+      "description": "Eliminating redundant work — common subexpression elimination, deduplication, sharing across calls.",
+      "examples": ["hoist invariant out of loop", "share parsed result across callers", "dedupe identical subqueries"]
+    }
+  }
+}

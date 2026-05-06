@@ -1,0 +1,9 @@
+.DS_Store
+*.swp
+*.swo
+*~
+/tmp/
+.autoresearch-last-refill
+results.tsv
+autoresearch-metrics.json
+hypotheses.jsonl
